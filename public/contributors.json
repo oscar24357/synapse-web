@@ -1,11 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:55:35.131Z",
+  "generatedAt": "2026-12-21T11:48:41.092Z",
   "scope": "label:drips-wave",
-  "contributors": [
-    {
-      "login": "KCEE0901",
-      "mergedPullRequests": 1,
-      "issuesResolved": 4
-    }
-  ]
+  "contributors": []
 }
